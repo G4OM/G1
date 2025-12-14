@@ -1,0 +1,68 @@
+/* reset-ish */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 2rem 1rem;
+  font-family: serif;
+  line-height: 1.6;
+  background: #fff;
+  color: #111;
+}
+
+/* layout */
+.nav {
+  max-width: 720px;
+  margin: 0 auto 3rem auto;
+}
+
+.content {
+  max-width: 720px;
+  margin: 0 auto;
+}
+
+/* nav */
+nav a {
+  text-decoration: none;
+  color: #111;
+  margin-right: 0.75rem;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+/* typography */
+h1 {
+  font-size: 1.8rem;
+  margin-bottom: 1rem;
+}
+
+p {
+  margin-bottom: 1rem;
+}
+
+/* blog list */
+.list {
+  list-style: none;
+  padding: 0;
+}
+
+.list li {
+  margin-bottom: 0.75rem;
+}
+
+.list .date {
+  color: #666;
+  font-size: 0.9rem;
+  margin-left: 0.5rem;
+}
+
+/* post meta */
+.date {
+  color: #666;
+  font-size: 0.9rem;
+  margin-bottom: 2rem;
+}
